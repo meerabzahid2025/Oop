@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\meera\\Downloads\\2 semester\\oop lab\\oop week02\\oop lab02 task01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9BC196DE-5ADC-4F5B-BC96-CCD63FC10DA9}|oop lab02 task01.csproj|c:\\users\\meera\\downloads\\2 semester\\oop lab\\oop week02\\oop lab02 task01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BC196DE-5ADC-4F5B-BC96-CCD63FC10DA9}|oop lab02 task01.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\meera\\Downloads\\2 semester\\oop lab\\oop week02\\oop lab02 task01\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\meera\\Downloads\\2 semester\\oop lab\\oop week02\\oop lab02 task01\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T16:27:35.038Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

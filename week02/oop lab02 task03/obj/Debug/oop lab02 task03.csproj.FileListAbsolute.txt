@@ -1,0 +1,7 @@
+C:\Users\meera\Downloads\2 semester\oop lab\oop week02\oop lab02 task03\bin\Debug\oop lab02 task03.exe.config
+C:\Users\meera\Downloads\2 semester\oop lab\oop week02\oop lab02 task03\bin\Debug\oop lab02 task03.exe
+C:\Users\meera\Downloads\2 semester\oop lab\oop week02\oop lab02 task03\bin\Debug\oop lab02 task03.pdb
+C:\Users\meera\Downloads\2 semester\oop lab\oop week02\oop lab02 task03\obj\Debug\oop lab02 task03.csproj.AssemblyReference.cache
+C:\Users\meera\Downloads\2 semester\oop lab\oop week02\oop lab02 task03\obj\Debug\oop lab02 task03.csproj.CoreCompileInputs.cache
+C:\Users\meera\Downloads\2 semester\oop lab\oop week02\oop lab02 task03\obj\Debug\oop lab02 task03.exe
+C:\Users\meera\Downloads\2 semester\oop lab\oop week02\oop lab02 task03\obj\Debug\oop lab02 task03.pdb
